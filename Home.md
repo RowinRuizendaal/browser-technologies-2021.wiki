@@ -1,5 +1,7 @@
 # Localstorage & cookies
 
+## Cookies
+
 #### Wat zijn cookies?
 Cookies zijn kleine bestandjes die een website op je computer, smartphone of tablet plaatst tijdens je bezoek aan de website.
 
@@ -69,7 +71,7 @@ Ik vind het een goed idee dat je gebruikers vraagt welke cookie gegevens ze wel 
 
 
 
-### Localstorage
+## Localstorage
 
 Met localStorage heb je toegang tot een Storage-object voor de oorsprong van het document; de opgeslagen gegevens worden opgeslagen in browsersessies. localStorage is vergelijkbaar met sessionStorage, behalve dat, hoewel gegevens die zijn opgeslagen in localStorage geen vervaldatum hebben, gegevens die zijn opgeslagen in sessionStorage worden gewist wanneer de pagina sessie eindigt.
 
