@@ -20,7 +20,7 @@ Tracking cookies volgen het bezoek aan de website om daarmee een profiel van web
 De Telecomwet vereist dat de eigenaar van een website je om toestemming vraagt voor het plaatsen van deze zogenoemde tracking cookies. Er kan bijvoorbeeld een scherm of pop-up op je beeldscherm verschijnen met informatie over de cookies met de vraag om op akkoord te klikken. Of er staat dat je akkoord gaat zodra je gebruik gaat maken van de website. Je bent er vrij in wel of geen toestemming te geven. Verder moet het gebruik van tracking cookies in een privacyverklaring vermeld zijn.
 
 
-### Hoe kan je cookies uitzetten?
+#### Hoe kan je cookies uitzetten?
 
 Firefox
  Ga naar de url about:preferences#privacy en schakel cookies uit
@@ -34,6 +34,39 @@ Google chrome
 5. From here, you can:
     5.1 Turn on cookies: Next to "Blocked," turn on the switch.
     5.2 Turn off cookies: Turn off Allow sites to save and read cookie data.
+
+
+#### Adblocker
+Je kan een adblocker gebruiken om advertenties en tracking cookies in de webbrowser te blokkeren.
+
+
+#### Wat gebeurd er als je cookies uitzet, terwijl je deze normaal aan had staan?
+
+Als je cookies uitzet, terwijl je ze aan had, logt hij je overal uit. Je kan daarna ook bijna nergens meer inloggen.
+
+#### Wat kan ik nog als ik cookies uitzet?
+
+Websites die gebruik maken van een inlogsysteem, werken allemaal niet meer :(. Sites zoals GitHub &  waar je moet inloggen om de content te kunnen zien, moet je cookies voor aan zetten.
+
+#### Wat gebeurd er als je cookies uitzet?
+Inloggen bij heel veel websites kan niet meer. Sommige websites geven je een error message, en sommige websites geven helemaal niks mee. Ook niet dat het aan de cookies ligt.
+
+![codepen](https://raw.githubusercontent.com/wiki/RowinRuizendaal/browser-technologies-2021/img/github-login.png)
+
+Cookies must be enabled to use github
+
+![codepen](https://raw.githubusercontent.com/wiki/RowinRuizendaal/browser-technologies-2021/img/codepen.png)
+
+Codepen zwart scherm op het uitzetten van cookies
+
+#### De cookiewet
+Websites moeten bezoekers toestemming vragen voor plaatsing van cookies. De cookiewet maakt een uitzondering voor cookies die niet privacygevoelig zijn. Bijvoorbeeld voor cookies die bezoekersaantallen bijhouden.
+
+Niet voor alle cookies is toestemming nodig. Voor cookies die geen of weinig inbreuk op de privacy maken, is geen toestemming van de bezoeker nodig. Dit zijn vaak cookies die een website beter laten werken.
+
+#### Wat vind ik van de cookiewet?
+Ik vind het een goed idee dat je gebruikers vraagt welke cookie gegevens ze wel en niet willen laten uitlezen. Zodat je als gebruiker precies weet wat er precies van jou getracked word en hoe ze hiermee omgaan.
+
 
 
 ### Localstorage
