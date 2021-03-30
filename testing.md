@@ -25,3 +25,8 @@ Goals:
 #### Desktop Edge
 
 ![dataset](https://raw.githubusercontent.com/wiki/RowinRuizendaal/browser-technologies-2021/img/edge.gif)
+
+
+#### Mobile Chrome
+
+![dataset](https://raw.githubusercontent.com/wiki/RowinRuizendaal/browser-technologies-2021/img/mobile-chrome.gif)
