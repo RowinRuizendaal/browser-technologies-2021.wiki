@@ -27,6 +27,13 @@ Goals:
 ![dataset](https://raw.githubusercontent.com/wiki/RowinRuizendaal/browser-technologies-2021/img/edge.gif)
 
 
-#### Mobile Chrome
+#### Mobile Android Chrome
 
 ![dataset](https://raw.githubusercontent.com/wiki/RowinRuizendaal/browser-technologies-2021/img/mobile-chrome.gif)
+
+
+### Mobile Safari IOS
+
+![dataset](https://raw.githubusercontent.com/wiki/RowinRuizendaal/browser-technologies-2021/img/mobile-safari.gif)
+
+
