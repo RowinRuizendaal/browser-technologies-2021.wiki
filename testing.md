@@ -3,3 +3,25 @@
 ### Main flow: Login and get to the enquete page
 
 ![dataset](https://raw.githubusercontent.com/wiki/RowinRuizendaal/browser-technologies-2021/img/accesible.gif)
+
+### Filling in the form
+
+![dataset](https://raw.githubusercontent.com/wiki/RowinRuizendaal/browser-technologies-2021/img/accesible-form.gif)
+
+
+### Testing different browsers & devices
+
+Goals:
+
+- Able to login
+- Fill in the form
+- Send the form
+
+#### Desktop Firefox
+
+![dataset](https://raw.githubusercontent.com/wiki/RowinRuizendaal/browser-technologies-2021/img/firefox.gif)
+
+
+#### Desktop Edge
+
+![dataset](https://raw.githubusercontent.com/wiki/RowinRuizendaal/browser-technologies-2021/img/edge.gif)
