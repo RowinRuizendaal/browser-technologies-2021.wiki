@@ -27,6 +27,9 @@ Goals:
 ![dataset](https://raw.githubusercontent.com/wiki/RowinRuizendaal/browser-technologies-2021/img/edge.gif)
 
 
+
+
+
 #### Mobile Android Chrome
 
 ![dataset](https://raw.githubusercontent.com/wiki/RowinRuizendaal/browser-technologies-2021/img/mobile-chrome.gif)
@@ -37,9 +40,22 @@ Goals:
 ![dataset](https://raw.githubusercontent.com/wiki/RowinRuizendaal/browser-technologies-2021/img/mobile-safari.gif)
 
 
+### Summary
+
+Spacing was not working correctly, so I added a extra layer for mobile with a margin bottom:
+
+```css
+.class {
+    margin-bottom: 4rem;
+}
+```
+
+
 ### Disabling core browser features: JS & CSS
 
 In this step, I will try to achieve the same goals as above, while disabling some core browser functionalities.
+
+### Firefox
 
 ### Disable cookies/javascript
 
@@ -48,3 +64,12 @@ In this step, I will try to achieve the same goals as above, while disabling som
 ### Disable localstorage
 
 ![dataset](https://raw.githubusercontent.com/wiki/RowinRuizendaal/browser-technologies-2021/img/disable-localstorage.gif)
+
+
+### Edge
+
+### Disable cookies/javascript
+
+![dataset](https://raw.githubusercontent.com/wiki/RowinRuizendaal/browser-technologies-2021/img/disable-localstorage-edge.gif)
+
+Unable to find how to disable localstorage in Edge, I spent hours to find a solutions but could not find anything about this particular topic
