@@ -8,6 +8,15 @@
 
 ![dataset](https://raw.githubusercontent.com/wiki/RowinRuizendaal/browser-technologies-2021/img/accesible-form.gif)
 
+### Summary
+
+Almost everything worked from the start except that the button was not tabbable so I've decided that i added a tabindex of 0 on the element:
+
+```HTML
+<button class="submit next" type="submit" tabindex="0">Volgende stap</button>
+
+```
+
 
 ### Testing different browsers & devices
 
