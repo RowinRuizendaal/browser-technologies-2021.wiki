@@ -1,6 +1,6 @@
 ## Keyboard accessibility
 
-### Main flow: Login and get to the enquete page
+### Main flow: Log in and get to the enquete page
 
 ![dataset](https://raw.githubusercontent.com/wiki/RowinRuizendaal/browser-technologies-2021/img/accesible.gif)
 
@@ -42,9 +42,9 @@ Goals:
 
 ### Summary
 
-Spacing was not working correctly, so I added a extra layer for mobile with a margin bottom:
+Spacing was not working correctly, so I added an extra layer for mobile with a margin-bottom if grid-gap is not supported:
 
-```css
+```CSS
 .class {
     margin-bottom: 4rem;
 }
