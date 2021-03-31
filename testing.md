@@ -67,6 +67,94 @@ Spacing was not working correctly, so I added an extra layer for mobile with a m
 }
 ```
 
+Also I am starting to notice that some variables did not work on older browsers so that is why I figured the following out:
+
+
+> Css variables not supported
+
+```CSS
+@supports(--css: variables) {
+     :root {
+        --wit: #FFFF;
+        --backgroundColor: #1a1f2b;
+        --blauw: rgb(38, 114, 236);
+        --roze: #e94560
+    }
+}
+````
+
+Also some of the browsers did not support flex or grid
+
+```CSS
+@supports (display: grid) {
+    .grid-container {
+        display: grid;
+        justify-items: center;
+        grid-template-columns: 1fr 1fr 1fr;
+        grid-template-columns: repeat(auto-fill, 30rem);
+        grid-gap: 4rem;
+    }
+}
+
+
+@supports (display: flex) {
+    .login {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+    }
+    .form {
+        display: flex;
+        justify-content: center;
+        align-items: flex-start;
+        flex-direction: column;
+    }
+    .header img {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+    .formhome {
+        display: flex;
+        flex-direction: column;
+    }
+    .text_container {
+        display: flex;
+        flex-direction: column;
+    }
+    .locked:hover .overlay {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+    nav div {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+    .enquete {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+    .form-container {
+        display: flex;
+        justify-content: flex-start;
+        flex-wrap: wrap;
+    }
+    .enquete-form {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-direction: column;
+    }
+    .buttons {
+        display: flex;
+    }
+}
+
+```
 
 ### Disabling core browser features: JS & CSS
 
