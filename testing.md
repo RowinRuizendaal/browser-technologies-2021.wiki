@@ -1,3 +1,11 @@
+## Color contrast
+
+![dataset](https://raw.githubusercontent.com/wiki/RowinRuizendaal/browser-technologies-2021/img/contrast.png)
+
+![dataset](https://raw.githubusercontent.com/wiki/RowinRuizendaal/browser-technologies-2021/img/contrast-2.png)
+
+
+
 ## Keyboard accessibility
 
 ### Main flow: Log in and get to the enquete page
